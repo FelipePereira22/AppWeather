@@ -1,0 +1,9 @@
+<div class="searchContainer">
+  <input
+    [value]="search()"
+    (input)="search.set($any($event.target).value)"
+    placeholder="Digite aqui a Cidade"
+    class="searchInput"
+  />
+  <button (click)="onSearch()" class="searchButton"><img src="/search.svg"></button>
+</div>

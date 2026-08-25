@@ -1,0 +1,15 @@
+.loading{
+  color: #ffffffa8;
+  padding: 5px 0 0 5px;
+  font-size: 14px;
+}
+
+.errorMessage{
+  display: flex;
+  align-items: center;
+  color: #e11d48;
+  font-weight: 500;
+  gap: 5px;
+  padding: 5px 0 0 3px;
+  font-size: 12px;
+}

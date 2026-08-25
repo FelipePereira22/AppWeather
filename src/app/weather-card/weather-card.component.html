@@ -1,0 +1,55 @@
+<div class="weather-card">
+    <div class="cityName">
+      <h2>{{ weather().name }}</h2>
+    </div>
+
+    <div class="temperature">
+      <img [src]="'https://openweathermap.org/img/wn/' + weather().weather[0].icon + '@2x.png'" alt="Ícone do clima" />
+      <p>{{ math.round(weather().main.temp) }} ºC</p>
+    </div>
+
+    <div class="weather-info">
+      <div class="info">
+        <img src="/tempmax.svg">
+        <div>
+          <h4>Temp. Máx:</h4>
+          <p>{{ math.round(weather().main.temp_max) }}ºC</p>
+        </div>
+      </div>
+      <div class="info">
+        <img src="/tempmin.svg">
+        <div>
+          <h4>Temp. Mín:</h4>
+          <p>{{math.round(weather().main.temp_min)}}ºC</p>
+        </div>
+      </div>
+      <div class="info">
+        <img src="/humidity.svg">
+        <div>
+          <h4>Umidade:</h4>
+          <p>{{math.round(weather().main.humidity)}}%</p>
+        </div>
+      </div>
+      <div class="info">
+        <img src="/wind.svg">
+        <div>
+          <h4>Vento:</h4>
+          <p>{{math.round(weather().wind.speed)}} km/h</p>
+        </div>
+      </div>
+      <div class="info">
+        <img src="/sunrise.svg">
+        <div>
+          <h4>Nascer do sol:</h4>
+          <p>{{formatTime(weather().sys.sunrise)}}</p>
+        </div>
+      </div>
+      <div class="info">
+        <img src="/sunset.svg">
+        <div>
+          <h4>Pôr do Sol:</h4>
+          <p>{{formatTime(weather().sys.sunset)}}</p>
+        </div>
+      </div>
+    </div>
+</div>

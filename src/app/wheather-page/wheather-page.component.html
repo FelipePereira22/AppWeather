@@ -1,0 +1,12 @@
+<app-wheather-search (searchOut)="onSearchCity($event)"/>
+
+@if (isLoading()){
+  <p class="loading">Carregando...</p>
+} @else if (errorMessage()) {
+  <div class="errorMessage">
+    <img src="/warning.svg">
+    <p>{{errorMessage()}}</p>
+  </div>
+} @else if (weatherData()){
+  <app-weather-card [weather]="weatherData()!"/>
+}
